@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #141311;
+    color: #f2ece1;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+html[data-theme="obsidian_parchment"] body {
+  background-color: #e8dfcc;
+  color: #302a22;
+}
+
+html[data-theme="obsidian_parchment"] [class~="bg-[#141311]"] { background-color: #e8dfcc !important; }
+html[data-theme="obsidian_parchment"] [class~="bg-[#181613]"] { background-color: #d8ccb5 !important; }
+html[data-theme="obsidian_parchment"] [class~="bg-[#141210]"],
+html[data-theme="obsidian_parchment"] [class~="bg-[#151310]"],
+html[data-theme="obsidian_parchment"] [class~="bg-[#171512]"],
+html[data-theme="obsidian_parchment"] [class~="bg-[#1c1a17]"],
+html[data-theme="obsidian_parchment"] [class~="bg-[#221f1a]"] { background-color: #f1e8d6 !important; }
+html[data-theme="obsidian_parchment"] [class~="border-[#2c261e]"],
+html[data-theme="obsidian_parchment"] [class~="border-[#332c23]"],
+html[data-theme="obsidian_parchment"] [class~="border-[#332d24]"],
+html[data-theme="obsidian_parchment"] [class~="border-[#383127]"],
+html[data-theme="obsidian_parchment"] [class~="border-[#3a3329]"] { border-color: #b9a98a !important; }
+html[data-theme="obsidian_parchment"] [class~="text-[#f2ece1]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#f3e8d2]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#f4ead5]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#e9dec9]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#ded3c1]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#dcd1bf]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#cfc4b2]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#e4d9c5]"] { color: #302a22 !important; }
+html[data-theme="obsidian_parchment"] [class~="text-[#bfb5a4]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#b5a790]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#9d917e]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#9c907d]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#8e826e]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#887c6a]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#7a7060]"],
+html[data-theme="obsidian_parchment"] [class~="text-[#766c5c]"] { color: #675a46 !important; }
+
+/* Custom subtle grimoire scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #171512;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b352c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c89d4a;
+}
