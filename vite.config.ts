@@ -10,6 +10,11 @@ import path from 'node:path';
 delete process.env.ELECTRON_RUN_AS_NODE;
 
 export default defineConfig({
+  server: {
+    watch: {
+      ignored: ['**/release/**'],
+    },
+  },
   plugins: [
     react(),
     tailwindcss(),
